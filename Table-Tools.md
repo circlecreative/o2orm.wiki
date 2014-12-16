@@ -1,6 +1,6 @@
 This functions is for helping you create, alter, truncate, empty or delete table.
 
-## O2ORM::$db->table->drop('table_name');
+### O2ORM::$db->table->drop('table_name');
 ---
 Using example:
 ```
@@ -9,7 +9,7 @@ O2ORM::$db->table->drop(['table1','table2']); // multiple table
 ```
 > returns num of tables are being successfully dropped.
 
-## O2ORM::$db->table->empty_table('table_name');
+### O2ORM::$db->table->empty_table('table_name');
 ---
 Using example:
 ```
@@ -30,7 +30,7 @@ O2ORM::$db->table->truncates(['table1','table2']); // multiple table
 
 These functions let you fetch table information.
 
-## O2ORM::$db->table->lists();
+### O2ORM::$db->table->lists();
 ---
 Using example:
 ```
@@ -54,7 +54,7 @@ if (O2ORM::$db->table->exists('table_name'))
 ```
 > returns true or false (Boolean)
 
-## O2ORM::$db->table->metadata('table_name');
+### O2ORM::$db->table->metadata('table_name');
 ---
 This tools gives you complete information about the table, such as: fields, primary keys, indexes and etc.
 > returns Table Metadata Objects
