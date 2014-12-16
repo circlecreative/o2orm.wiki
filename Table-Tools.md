@@ -1,3 +1,33 @@
+This functions is for helping you create, alter, truncate, empty or delete table.
+
+## O2ORM::$db->table->drop('table_name');
+---
+Using example:
+```
+O2ORM::$db->table->drop('table_name'); // single table
+O2ORM::$db->table->drop(['table1','table2']); // multiple table
+```
+-> returns num of tables are being successfully dropped.
+
+## O2ORM::$db->table->empty_table('table_name');
+---
+Using example:
+```
+O2ORM::$db->table->empty_table('table_name'); // single table
+O2ORM::$db->table->empty_table(['table1','table2']); // multiple table
+```
+-> returns num of tables are being successfully empty.
+
+## O2ORM::$db->table->truncates('table_name');
+---
+Using example:
+```
+O2ORM::$db->table->truncates('table_name'); // single table
+O2ORM::$db->table->truncates(['table1','table2']); // multiple table
+```
+-> returns num of tables are being successfully truncated.
+
+
 These functions let you fetch table information.
 
 ## O2ORM::$db->table->lists();
